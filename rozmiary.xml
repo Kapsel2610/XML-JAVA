@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Właściwości czcionki"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:background="#558B2F" />
+
+    <TextView
+        android:id="@+id/txtRozmiar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Rozmiar:"
+        android:textSize="14sp"
+        android:textColor="#555555" />
+
+    <SeekBar
+        android:id="@+id/seekBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="40"
+        android:progress="20"
+        android:progressTint="#E91E63"
+        android:thumbTint="#E91E63" />
+
+    <TextView
+        android:id="@+id/txtCytat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dzień dobry"
+        android:textSize="12sp"
+        android:textColor="#555555" />
+
+    <Button
+        android:id="@+id/btnZmien"
+        android:layout_width="80dp"
+        android:layout_height="45dp"
+        android:layout_gravity="center_horizontal"
+        android:text=">>"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#558B2F" />
+
+</LinearLayout>
